@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "archlens": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "archlens-mcp@0.1.0",
+        "mcp"
+      ]
+    }
+  }
+}

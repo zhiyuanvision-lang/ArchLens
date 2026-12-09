@@ -1,0 +1,83 @@
+{
+  "name": "dsh-archlens",
+  "version": "0.1.0",
+  "description": "Codebase architecture graph, N-hop refactor blast radius, Tarjan SCC cycle & layer-violation audit, and PageRank onboarding tour for TypeScript, Python, Go & Rust — 100% locally.",
+  "homepage": "https://zhiyuanv.com/archlens.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhiyuanvision-lang/ArchLens.git",
+    "directory": "packages/harness"
+  },
+  "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "codebase",
+    "graph",
+    "architecture",
+    "dependency graph",
+    "blast radius",
+    "impact analysis",
+    "call graph",
+    "circular dependency",
+    "tarjan",
+    "layer architecture",
+    "codebase map",
+    "refactor",
+    "dead code",
+    "onboarding",
+    "dependency cruiser",
+    "madge",
+    "sourcegraph",
+    "codescene",
+    "mcp",
+    "cursor",
+    "claude",
+    "claude code",
+    "codex",
+    "deepseek",
+    "vscode",
+    "架构图谱",
+    "爆炸半径",
+    "循环依赖",
+    "archlens"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.2.0-0 <1.0.0"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "bin",
+    "web",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}

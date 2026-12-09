@@ -1,0 +1,51 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "archlens",
+  "displayName": "Codebase Graph & Blast · ArchLens",
+  "version": "0.1.0",
+  "description": "Codebase architecture graph, N-hop refactor blast radius, Tarjan SCC cycle & layer-violation audit, and PageRank onboarding tour for TypeScript, Python, Go & Rust — 100% locally.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Use ArchLens in the current workspace",
+    "Run ArchLens on this project and open the interactive view"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/archlens.html",
+  "repository": "https://github.com/zhiyuanvision-lang/ArchLens",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": [
+    "codebase",
+    "graph",
+    "architecture",
+    "dependency graph",
+    "blast radius",
+    "impact analysis",
+    "call graph",
+    "circular dependency",
+    "tarjan",
+    "layer architecture",
+    "codebase map",
+    "refactor",
+    "dead code",
+    "onboarding",
+    "dependency cruiser",
+    "madge",
+    "sourcegraph",
+    "codescene",
+    "mcp",
+    "cursor",
+    "claude",
+    "claude code",
+    "codex",
+    "deepseek",
+    "vscode",
+    "架构图谱",
+    "爆炸半径",
+    "循环依赖",
+    "archlens"
+  ]
+}

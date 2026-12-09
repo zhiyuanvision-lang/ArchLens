@@ -1,0 +1,19 @@
+{
+  "displayName": "代码架构图谱与重构爆炸半径 · ArchLens",
+  "description": "纯本地代码架构图谱与重构爆炸半径引擎：静态索引 TS/JS/Python/Go/Rust 依赖，计算 N 跳反向影响锥、受影响路由与数据表、Tarjan 循环依赖与分层越界审计，零云端消耗。",
+  "archlens.openStudio.title": "ArchLens: 打开代码架构图谱与爆炸半径工作台",
+  "archlens.blastActiveFile.title": "ArchLens: 分析当前文件重构爆炸半径",
+  "archlens.auditWorkspace.title": "ArchLens: 审计当前工作区架构健康度",
+  "archlens.rateExtension.title": "ArchLens: 五星好评鼓励 ⭐",
+  "walkthrough.title": "30 秒掌握 ArchLens 代码图谱与重构爆炸半径",
+  "walkthrough.description": "纯本地索引多语言模块依赖、追踪 N 跳反向调用爆炸半径、拦截 Tarjan 循环依赖与分层越界，并生成 5 步中心度导览。",
+  "walkthrough.stepIndex.title": "1. 多语言静态索引模块、路由、数据表与测试",
+  "walkthrough.stepIndex.description": "零云端外传本地解析 TypeScript/JavaScript/Python/Go/Rust 模块导入、tsconfig 别名、HTTP 路由、SQL 表与测试覆盖关联。",
+  "walkthrough.stepIndex.media": "walkthroughs/step-index.zh-cn.md",
+  "walkthrough.stepBlast.title": "2. 改代码前先算 N 跳重构爆炸半径",
+  "walkthrough.stepBlast.description": "按跳数列出受影响调用方、HTTP 路由、数据表、必跑测试清单与 0–100 分爆炸风险评分。\n[分析当前文件爆炸半径](command:archlens.blastActiveFile)",
+  "walkthrough.stepBlast.media": "walkthroughs/step-blast.zh-cn.md",
+  "walkthrough.stepAudit.title": "3. Tarjan 循环依赖、分层越界审计与 5 步导览",
+  "walkthrough.stepAudit.description": "检测强连通环路、ui -> db 等架构越界、God Module 与死导出，并在工作台生成 5 步代码导览。\n[打开 ArchLens 工作台](command:archlens.openStudio)",
+  "walkthrough.stepAudit.media": "walkthroughs/step-audit.zh-cn.md"
+}

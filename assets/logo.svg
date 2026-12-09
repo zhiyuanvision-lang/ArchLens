@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#312E81"/>
+      <stop offset="55%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="node" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#E0E7FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)"/>
+  <rect x="9.5" y="9.5" width="237" height="237" rx="54.5" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="3"/>
+
+  <!-- Blast radius rings -->
+  <circle cx="128" cy="128" r="78" fill="none" stroke="rgba(165,243,252,0.28)" stroke-width="4" stroke-dasharray="10 8"/>
+  <circle cx="128" cy="128" r="50" fill="none" stroke="rgba(253,224,71,0.45)" stroke-width="4"/>
+
+  <!-- Dependency graph edges -->
+  <line x1="128" y1="128" x2="66" y2="72" stroke="#A5F3FC" stroke-width="6" stroke-linecap="round"/>
+  <line x1="128" y1="128" x2="190" y2="72" stroke="#A5F3FC" stroke-width="6" stroke-linecap="round"/>
+  <line x1="128" y1="128" x2="66" y2="184" stroke="#FDE047" stroke-width="6" stroke-linecap="round"/>
+  <line x1="128" y1="128" x2="190" y2="184" stroke="#FDE047" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Outer dependent module nodes -->
+  <circle cx="66" cy="72" r="18" fill="url(#node)" stroke="#38BDF8" stroke-width="4"/>
+  <circle cx="190" cy="72" r="18" fill="url(#node)" stroke="#38BDF8" stroke-width="4"/>
+  <circle cx="66" cy="184" r="18" fill="url(#node)" stroke="#FBBF24" stroke-width="4"/>
+  <circle cx="190" cy="184" r="18" fill="url(#node)" stroke="#FBBF24" stroke-width="4"/>
+
+  <!-- Core target node -->
+  <circle cx="128" cy="128" r="26" fill="#0F172A" stroke="#FDE047" stroke-width="5.5"/>
+  <circle cx="128" cy="128" r="10" fill="#38BDF8"/>
+</svg>

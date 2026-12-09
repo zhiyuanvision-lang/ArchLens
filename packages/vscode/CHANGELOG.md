@@ -1,0 +1,9 @@
+# Changelog
+
+## 0.1.0 (2026-12-09)
+
+- Initial release of **Codebase Graph & Blast · ArchLens** across VS Code, Open VSX, Cursor, Claude Code, Codex, DeepSeek Harness (`dsh-archlens`), Google Antigravity, and npm (`archlens-mcp`).
+- Polyglot static codebase indexer for TypeScript, JavaScript, Python, Go, and Rust (`tsconfig.json` `paths`, exported symbols, HTTP routes, SQL/ORM tables, and test links).
+- N-hop reverse blast radius engine (`0..100` Blast Risk Score, impacted routes/tables, covering tests, untested hotspots, and git-diff support).
+- Deterministic architecture health engine using Tarjan SCC circular dependency detection, layer boundary rules, God-module coupling metrics, and dead export detection.
+- PageRank centrality 5-step onboarding tour and interactive bilingual Studio UI.

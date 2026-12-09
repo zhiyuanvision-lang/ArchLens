@@ -1,0 +1,19 @@
+{
+  "displayName": "Codebase Graph & Blast · ArchLens",
+  "description": "Local codebase dependency graph, N-hop refactor blast radius, Tarjan SCC circular dependency & layer-violation audit, and PageRank onboarding tour for TypeScript, JavaScript, Python, Go, and Rust across Cursor, Claude Code, Codex, DeepSeek Harness, VS Code, and Antigravity.",
+  "archlens.openStudio.title": "ArchLens: Open Dependency Graph & Blast Radius Studio",
+  "archlens.blastActiveFile.title": "ArchLens: Analyze Active File Blast Radius",
+  "archlens.auditWorkspace.title": "ArchLens: Audit Workspace Architecture Health",
+  "archlens.rateExtension.title": "ArchLens: Rate 5 Stars ⭐",
+  "walkthrough.title": "Map Codebase Architecture & Blast Radius in 30s",
+  "walkthrough.description": "Index polyglot modules, trace N-hop refactor impact cones, catch Tarjan SCC cycles & layer violations, and generate 5-step onboarding tours locally.",
+  "walkthrough.stepIndex.title": "1. Index Polyglot Modules, Routes, Tables & Tests",
+  "walkthrough.stepIndex.description": "Statically parse TypeScript, JavaScript, Python, Go, and Rust imports, tsconfig paths, HTTP routes, SQL/ORM tables, and test links locally.",
+  "walkthrough.stepIndex.media": "walkthroughs/step-index.en.md",
+  "walkthrough.stepBlast.title": "2. Trace N-Hop Refactor Blast Radius Before Editing",
+  "walkthrough.stepBlast.description": "Compute reverse caller cones, impacted HTTP routes and DB tables, covering test files, and a 0-100 Blast Risk Score.\n[Analyze Active File](command:archlens.blastActiveFile)",
+  "walkthrough.stepBlast.media": "walkthroughs/step-blast.en.md",
+  "walkthrough.stepAudit.title": "3. Audit Circular Cycles, Layer Rules & Onboarding Tour",
+  "walkthrough.stepAudit.description": "Catch Tarjan SCC cycles, ui -> db or core -> cli layer violations, God modules, and dead exports inside ArchLens Studio.\n[Open ArchLens Studio](command:archlens.openStudio)",
+  "walkthrough.stepAudit.media": "walkthroughs/step-audit.en.md"
+}
