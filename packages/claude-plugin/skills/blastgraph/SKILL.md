@@ -1,11 +1,11 @@
 ---
-name: archlens
+name: blastgraph
 description: Map codebase dependency graphs, compute N-hop refactor blast radius (affected callers, HTTP routes, DB tables, covering tests), audit Tarjan SCC circular dependencies and layer violations, and generate 5-step centrality onboarding tours.
 ---
 
-# Codebase Graph & Blast · ArchLens
+# Codebase Graph & Blast · BlastGraph
 
-ArchLens guides AI coding agents to analyze refactor impact and architectural boundaries systematically before editing shared modules.
+BlastGraph guides AI coding agents to analyze refactor impact and architectural boundaries systematically before editing shared modules.
 
 ## 1. Pre-Refactor Blast Radius Checklist
 
