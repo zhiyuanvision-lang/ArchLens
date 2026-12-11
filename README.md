@@ -1,5 +1,7 @@
 # Codebase Graph & Blast · ArchLens
 
+[![zhiyuanvision-lang/ArchLens MCP server](https://glama.ai/mcp/servers/zhiyuanvision-lang/ArchLens/badges/score.svg)](https://glama.ai/mcp/servers/zhiyuanvision-lang/ArchLens)
+
 > **Local codebase dependency graph, N-hop refactor blast radius analyzer, Tarjan SCC circular dependency & layer-violation audit, and PageRank onboarding tour for TypeScript, JavaScript, Python, Go, and Rust — 100% locally.**
 
 ![ArchLens Demo](assets/demo-archlens-en.gif)
