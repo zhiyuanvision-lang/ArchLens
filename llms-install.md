@@ -1,4 +1,4 @@
-# Codebase Graph & Blast · ArchLens — One-Click MCP Installation Guide (`llms-install.md`)
+# Codebase Graph & Blast Radius · ArchLens — One-Click MCP Installation Guide (`llms-install.md`)
 
 ArchLens (`archlens-mcp`) is a 100% local Node.js (>= 24) MCP server and polyglot codebase architecture analyzer. It statically indexes TypeScript, JavaScript, Python, Go, and Rust modules, resolves `tsconfig.json` `paths`, maps HTTP routes, SQL/ORM tables, and test links, computes N-hop reverse refactor blast radius cones, detects circular dependencies via Tarjan SCC and layer violations, and generates 5-step PageRank onboarding tours — with zero cloud calls and zero LLM token burn.
 

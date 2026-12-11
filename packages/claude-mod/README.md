@@ -1,4 +1,4 @@
-# Codebase Graph & Blast · ArchLens
+# Codebase Graph & Blast Radius · ArchLens
 
 Full local plugin package for Claude Code (including bundled `bin/archlens.cjs` and `.mcp.json`).
 

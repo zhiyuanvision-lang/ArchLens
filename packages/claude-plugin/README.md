@@ -1,4 +1,4 @@
-# Codebase Graph & Blast · BlastGraph
+# Codebase Graph & Blast Radius · BlastGraph
 
 Local polyglot codebase dependency graph, N-hop refactor blast radius analyzer, Tarjan SCC circular dependency & layer-violation audit, and PageRank 5-step onboarding tour — 100% locally.
 

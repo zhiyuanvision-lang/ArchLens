@@ -1,4 +1,4 @@
-# 代码架构图谱与重构爆炸半径 · ArchLens (`dsh-archlens`)
+# 代码依赖图与改动影响分析 · ArchLens (`dsh-archlens`)
 
 纯本地多语言代码架构图谱、重构爆炸半径与循环依赖审计插件：在 DeepSeek Harness 右侧栏直接静态索引 TypeScript / JavaScript / Python / Go / Rust 模块与符号依赖，计算 N 跳反向影响锥、受影响 HTTP 路由、数据表与必跑测试清单，运行 Tarjan 强连通分量检测循环依赖与分层越界，并生成 5 步中心度导览。
 

@@ -1,6 +1,4 @@
-# Codebase Graph & Blast · ArchLens
-
-[![zhiyuanvision-lang/ArchLens MCP server](https://glama.ai/mcp/servers/zhiyuanvision-lang/ArchLens/badges/score.svg)](https://glama.ai/mcp/servers/zhiyuanvision-lang/ArchLens)
+# Codebase Graph & Blast Radius · ArchLens
 
 > **Local codebase dependency graph, N-hop refactor blast radius analyzer, Tarjan SCC circular dependency & layer-violation audit, and PageRank onboarding tour for TypeScript, JavaScript, Python, Go, and Rust — 100% locally.**
 
@@ -37,7 +35,7 @@ npx -y archlens-mcp@latest install --hosts antigravity
 
 ### VS Code / Cursor / Windsurf / TRAE
 
-Install **Codebase Graph & Blast · ArchLens** (`inkmap.archlens-vscode`) from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=inkmap.archlens-vscode) or [Open VSX](https://open-vsx.org/extension/inkmap/archlens-vscode).
+Install **Codebase Graph & Blast Radius · ArchLens** (`inkmap.archlens-vscode`) from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=inkmap.archlens-vscode) or [Open VSX](https://open-vsx.org/extension/inkmap/archlens-vscode).
 
 ### ChatGPT & OpenAI Codex (Universal Agent Plugin & GitHub Marketplace)
 

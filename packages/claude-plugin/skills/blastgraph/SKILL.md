@@ -3,7 +3,7 @@ name: blastgraph
 description: Map codebase dependency graphs, compute N-hop refactor blast radius (affected callers, HTTP routes, DB tables, covering tests), audit Tarjan SCC circular dependencies and layer violations, and generate 5-step centrality onboarding tours.
 ---
 
-# Codebase Graph & Blast · BlastGraph
+# Codebase Graph & Blast Radius · BlastGraph
 
 BlastGraph guides AI coding agents to analyze refactor impact and architectural boundaries systematically before editing shared modules.
 

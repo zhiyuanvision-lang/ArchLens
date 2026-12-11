@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.zhiyuanvision-lang/archlens",
-  "title": "Codebase Graph & Blast · ArchLens",
-  "description": "Local codebase dependency graph, N-hop blast radius & Tarjan cycle audit for TS/Py/Go/Rust.",
-  "version": "0.1.0",
+  "title": "Codebase Graph & Blast Radius · ArchLens",
+  "description": "Codebase graph & blast radius: dependency graph, impact analysis & circular dependency audit.",
+  "version": "0.1.1",
   "websiteUrl": "https://zhiyuanv.com/archlens.html",
   "icons": [
     {
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "archlens-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": {
         "type": "stdio"
       },

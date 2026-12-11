@@ -1,4 +1,4 @@
-# Codebase Graph & Blast · ArchLens (`dsh-archlens`)
+# Codebase Graph & Blast Radius · ArchLens (`dsh-archlens`)
 
 Local polyglot dependency graph, N-hop refactor blast radius analyzer, Tarjan SCC cycle & layer-violation audit, and PageRank onboarding tour inside DeepSeek Harness.
 

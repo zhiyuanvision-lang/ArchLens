@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 (2026-12-11)
+
+- New store title "Codebase Graph & Blast Radius · ArchLens", with a description and search keywords picked by what people type in each store.
+- Refreshed demo GIFs and social preview.
+
 ## 0.1.0 (2026-12-09)
 
 - Initial release of **Codebase Graph & Blast · ArchLens** across VS Code, Open VSX, Cursor, Claude Code, Codex, DeepSeek Harness (`dsh-archlens`), Google Antigravity, and npm (`archlens-mcp`).

@@ -1,6 +1,6 @@
 {
-  "displayName": "Codebase Graph & Blast · ArchLens",
-  "description": "Local codebase dependency graph, N-hop refactor blast radius, Tarjan SCC circular dependency & layer-violation audit, and PageRank onboarding tour for TypeScript, JavaScript, Python, Go, and Rust across Cursor, Claude Code, Codex, DeepSeek Harness, VS Code, and Antigravity.",
+  "displayName": "Codebase Graph & Blast Radius · ArchLens",
+  "description": "Codebase graph & blast radius: map the dependency graph of TypeScript, JavaScript, Python, Go & Rust repos, run impact analysis before a refactor (callers, routes, tests), find circular dependency cycles and layer violations. 100% local.",
   "archlens.openStudio.title": "ArchLens: Open Dependency Graph & Blast Radius Studio",
   "archlens.blastActiveFile.title": "ArchLens: Analyze Active File Blast Radius",
   "archlens.auditWorkspace.title": "ArchLens: Audit Workspace Architecture Health",

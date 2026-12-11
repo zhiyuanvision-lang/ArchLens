@@ -1,4 +1,4 @@
-# Codebase Graph & Blast · ArchLens
+# Codebase Graph & Blast Radius · ArchLens
 
 **Local codebase dependency graph, N-hop refactor blast radius analyzer, Tarjan SCC circular dependency & layer-violation audit, and PageRank onboarding tour across Cursor, Claude Code, Codex, DeepSeek Harness, VS Code, and Antigravity.**
 
